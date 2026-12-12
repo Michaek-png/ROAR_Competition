@@ -1,0 +1,35 @@
+submission from: C:\Users/wzh07/AppData/Local/Temp/claude/s/021673245492/scratchpad/roar_analysis/tests/g1n\submission.py
+WARNING: Version mismatch detected: You are trying to connect to a simulator that might be incompatible with this API 
+WARNING: Client API version     = 0.9.12 
+WARNING: Simulator API version  = 0.9.12-dirty 
+map: Monza
+physics dumped
+HOLD fired 1:C1:thron at tick 512 ci 485
+HOLD fired 1:C2:thron at tick 694 ci 686
+HOLD fired 1:C3:thron at tick 843 ci 861
+tick 1000 t=49.9s v=57.2 wp=1030 wall=5s
+HOLD fired 1:C4:thron at tick 1188 ci 1361
+HOLD fired 1:C5:thron at tick 1569 ci 1925
+tick 2000 t=99.9s v=71.5 wp=2535 wall=10s
+HOLD fired 1:C6:thron at tick 2091 ci 2717
+lap mark 1 at t=109.85
+HOLD fired 2:C1:thron at tick 2569 ci 486
+HOLD fired 2:C2:thron at tick 2750 ci 684
+HOLD fired 2:C3:thron at tick 2900 ci 862
+tick 3000 t=150.0s v=50.2 wp=3729 wall=15s
+HOLD fired 2:C4:thron at tick 3244 ci 1359
+HOLD fired 2:C5:thron at tick 3624 ci 1922
+tick 4000 t=200.0s v=71.0 wp=5211 wall=20s
+HOLD fired 2:C6:thron at tick 4158 ci 2729
+lap mark 2 at t=212.65
+HOLD fired 3:C1:thron at tick 4625 ci 485
+HOLD fired 3:C2:thron at tick 4806 ci 684
+HOLD fired 3:C3:thron at tick 4956 ci 862
+tick 5000 t=250.0s v=43.0 wp=6441 wall=26s
+HOLD fired 3:C4:thron at tick 5300 ci 1359
+HOLD fired 3:C5:thron at tick 5680 ci 1922
+tick 6000 t=300.0s v=68.3 wp=7887 wall=31s
+HOLD fired 3:C6:thron at tick 6213 ci 2727
+LATE_MSGS n=9 of 6302 ticks: [(150, 43, 'th 0->1'), (1064, 1150, 'br 0.00->0.00'), (1770, 2181, 'br 0.00->0.00'), (1844, 2293, 'br 0.00->0.00'), (4038, 2532, 'br 0.00->0.00'), (4187, 2751, 'br 0.00->0.00'), (4557, 377, 'br 0.00->0.00'), (5139, 1091, 'br 0.00->0.00'), (5734, 1995, 'br 0.00->0.00')]
+ELAPSED 315.10 s  ticks=6302 lap_marks=[109.84999999999584, 212.65000000001433] collisions=[] wall=33s
+ROAR_PY_CARLA: Cleaning up actor instance map

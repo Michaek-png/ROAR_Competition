@@ -1,0 +1,17 @@
+submission from: C:\Users/wzh07/AppData/Local/Temp/claude/s/021673245492/scratchpad/roar_analysis/tests/g1\submission.py
+WARNING: Version mismatch detected: You are trying to connect to a simulator that might be incompatible with this API 
+WARNING: Client API version     = 0.9.12 
+WARNING: Simulator API version  = 0.9.12-dirty 
+map: Monza
+physics dumped
+tick 1000 t=49.9s v=59.0 wp=1055 wall=4s
+tick 2000 t=99.9s v=71.5 wp=2568 wall=8s
+lap mark 1 at t=108.90
+tick 3000 t=150.0s v=53.2 wp=3754 wall=12s
+tick 4000 t=200.0s v=71.3 wp=5248 wall=16s
+lap mark 2 at t=211.55
+tick 5000 t=250.0s v=46.3 wp=6467 wall=19s
+tick 6000 t=300.0s v=70.0 wp=7930 wall=23s
+LATE_MSGS n=5 of 6276 ticks: [(588, 576, 'br 0.00->0.00'), (1096, 1231, 'br 0.00->0.00'), (1449, 1747, 'br 0.00->0.00'), (5360, 1465, 'br 0.00->0.00'), (6164, 2698, 'br 1.00->1.00')]
+ELAPSED 313.80 s  ticks=6276 lap_marks=[108.8999999999959, 211.55000000001408] collisions=[] wall=24s
+ROAR_PY_CARLA: Cleaning up actor instance map

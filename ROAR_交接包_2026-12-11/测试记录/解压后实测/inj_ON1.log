@@ -1,0 +1,35 @@
+submission from: C:\Users\wzh07\AppData\Local\Temp\claude\s\021673245492\scratchpad\handover_work\unzip_test\ROAR_交接包_2026-12-11\submission.py
+WARNING: Version mismatch detected: You are trying to connect to a simulator that might be incompatible with this API 
+WARNING: Client API version     = 0.9.12 
+WARNING: Simulator API version  = 0.9.12-dirty 
+map: Monza
+physics dumped
+HOLD fired 1:C1:onset at tick 473 ci 450
+HOLD fired 1:C2:onset at tick 674 ci 679
+HOLD fired 1:C3:onset at tick 821 ci 852
+tick 1000 t=49.9s v=58.8 wp=1052 wall=5s
+HOLD fired 1:C4:onset at tick 1157 ci 1335
+HOLD fired 1:C5:onset at tick 1541 ci 1904
+tick 2000 t=99.9s v=71.5 wp=2565 wall=11s
+HOLD fired 1:C6:onset at tick 2042 ci 2669
+lap mark 1 at t=108.95
+HOLD fired 2:C1:onset at tick 2525 ci 447
+HOLD fired 2:C2:onset at tick 2728 ci 679
+HOLD fired 2:C3:onset at tick 2875 ci 852
+tick 3000 t=150.0s v=52.7 wp=3751 wall=16s
+HOLD fired 2:C4:onset at tick 3210 ci 1334
+HOLD fired 2:C5:onset at tick 3595 ci 1905
+tick 4000 t=200.0s v=71.3 wp=5244 wall=21s
+HOLD fired 2:C6:onset at tick 4096 ci 2669
+lap mark 2 at t=211.65
+HOLD fired 3:C1:onset at tick 4579 ci 447
+HOLD fired 3:C2:onset at tick 4782 ci 679
+HOLD fired 3:C3:onset at tick 4929 ci 852
+tick 5000 t=250.0s v=45.7 wp=6463 wall=26s
+HOLD fired 3:C4:onset at tick 5264 ci 1334
+HOLD fired 3:C5:onset at tick 5649 ci 1905
+tick 6000 t=300.0s v=69.8 wp=7923 wall=31s
+HOLD fired 3:C6:onset at tick 6150 ci 2669
+LATE_MSGS n=6 of 6279 ticks: [(136, 43, 'br 0.00->0.00'), (456, 422, 'br 0.00->0.00'), (1301, 1522, 'br 0.00->0.00'), (1343, 1579, 'br 0.00->0.00'), (3017, 1023, 'br 0.00->0.00'), (4428, 215, 'br 0.00->0.00')]
+ELAPSED 313.95 s  ticks=6279 lap_marks=[108.9499999999959, 211.6500000000141] collisions=[] wall=33s
+ROAR_PY_CARLA: Cleaning up actor instance map

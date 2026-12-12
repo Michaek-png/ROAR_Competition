@@ -1,0 +1,13 @@
+submission from: C:\Users/wzh07/AppData/Local/Temp/claude/s/021673245492/scratchpad/roar_analysis/tests/g1\submission.py
+runner from: C:\Users/wzh07/Desktop/VEX/ROAR/ROAR_Competition/competition_code\competition_runner.py
+WARNING: Version mismatch detected: You are trying to connect to a simulator that might be incompatible with this API 
+WARNING: Client API version     = 0.9.12 
+WARNING: Simulator API version  = 0.9.12-dirty 
+total length: 8325
+reach waypoints 0 at [-284.64941406  393.75805664    0.        ]
+reach waypoints 0 at [-284.64941406  393.75805664    0.        ]
+...（中间约 6270 行 reach waypoints 进度输出略）...
+reach waypoints 8320 at [-281.25653076  383.29586792    0.        ]
+end of the loop
+OFFICIAL RESULT: {'elapsed_time': 313.65000000003727} wall 78 s
+ROAR_PY_CARLA: Cleaning up actor instance map
